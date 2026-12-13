@@ -16,3 +16,4 @@ a.store{display:inline-block;background:var(--leaf);color:#fff;text-decoration:n
 .point{background:var(--card);border-radius:24px;padding:20px 22px;box-shadow:0 6px 0 #BCD6C6}.point h2{margin:0 0 6px;font-size:20px}.point p{margin:0}
 .home .card{margin:28px 0 0}.home footer{padding:0 0 48px}
 @media(max-width:520px){.hero h1{font-size:44px}.lead{font-size:18px}}
+.badge{margin:24px 0 0}.badge img{max-width:100%;height:auto}
